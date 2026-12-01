@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f28">
+  <title>Julequiz 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="ornament" aria-hidden="true">✦ &nbsp; ✳ &nbsp; ✦</div>
+      <p class="eyebrow">En liten naturgåte hver dag</p>
+      <h1>Julequiz <span>2026</span></h1>
+      <p class="intro">Åpne en luke, se på bildet og gjett hvilken art som gjemmer seg bak.</p>
+      <div class="hero-divider" aria-hidden="true">❄</div>
+    </header>
+
+    <main>
+      <div class="calendar-heading">
+        <div>
+          <p class="eyebrow">1. – 24. desember</p>
+          <h2>Årets julekalender</h2>
+        </div>
+        <p class="calendar-note">Nye luker åpner ved midnatt norsk tid.</p>
+      </div>
+      <p id="storage-warning" class="notice warning" role="alert" hidden></p>
+      <p id="config-error" class="notice warning" role="alert" hidden></p>
+      <div id="calendar" class="calendar" aria-label="Julekalenderens luker"></div>
+      <p class="hint">✦ &nbsp; Svarene dine lagres i nettleseren på denne enheten.</p>
+    </main>
+    <footer>God jul og lykke til med gåtene! <span aria-hidden="true">✦</span></footer>
+  </div>
+
+  <dialog id="quiz-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button id="close-dialog" class="close" type="button" aria-label="Lukk">×</button>
+      <p class="eyebrow" id="dialog-date"></p>
+      <h2 id="dialog-title"></h2>
+      <div id="quiz-content"></div>
+    </div>
+  </dialog>
+</body>
+</html>
