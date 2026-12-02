@@ -41,3 +41,11 @@ QUIZ_CONFIG.days[3] = {
   hint: "Grønnsak som ofte brukes i salater og supper",
   explanation: "Stang-seller-i - stangselleri"
 };
+
+QUIZ_CONFIG.days[4] = {
+  day: 5,
+  image: "./bilder/bloddraapesvermer.jpg",
+  answers: ['bloddråpesvermer','bloddråpesvermere'],
+  hint: "Insekt som øfte flyr høyt til fjells",
+  explanation: "Bloddråpe-svermer/sverming - bloddraapesvermer"
+};
