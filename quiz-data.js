@@ -38,7 +38,7 @@ QUIZ_CONFIG.days[3] = {
   day: 4,
   image: "./bilder/stangselleri.jpg",
   answers: ['stangselleri'],
-  hint: "Grønnsak som ofte brukes i salater og supper",
+  hint: "Grønnsak som ofte brukes i salater og supper. Kanskje er du på sporet men ikke spesifikk nok..",
   explanation: "Stang-seller-i - stangselleri"
 };
 
