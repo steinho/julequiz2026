@@ -73,6 +73,21 @@ function validateConfig() {
   if (QUIZ_CONFIG.days.some(quiz => quiz.hint !== undefined && typeof quiz.hint !== "string")) {
     throw new Error("Hint må være tekst.");
   }
+  for (const quiz of QUIZ_CONFIG.days) {
+    if (quiz.link === undefined || quiz.link === "") continue;
+    if (typeof quiz.link !== "string") {
+      throw new Error(`Lenken for luke ${quiz.day} må være en nettadresse.`);
+    }
+    let url;
+    try {
+      url = new URL(quiz.link);
+    } catch (error) {
+      throw new Error(`Lenken for luke ${quiz.day} er ikke en gyldig nettadresse.`, { cause: error });
+    }
+    if (!["http:", "https:"].includes(url.protocol)) {
+      throw new Error(`Lenken for luke ${quiz.day} må begynne med http:// eller https://.`);
+    }
+  }
 }
 
 function normalize(value) {
@@ -159,6 +174,13 @@ function renderQuiz(quiz, image) {
     if (state.status === "correct") {
       result.append(makeElement("p", "", `Fasit: ${quiz.answers.join(", ")}`));
       if (quiz.explanation.trim()) result.append(makeElement("p", "", quiz.explanation));
+      if (quiz.link) {
+        const link = makeElement("a", "species-link", "Les mer om arten (åpnes i ny fane)");
+        link.href = quiz.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        result.append(link);
+      }
     }
     content.append(result);
     if (state.status !== "correct") {

@@ -4,7 +4,7 @@ En julekalender med bildegåter laget med HTML, CSS og JavaScript. Åpne `index.
 
 ## Legg til oppgaver
 
-Legg bildefilene i en mappe kalt `bilder` i denne mappen. Åpne `quiz-data.js` og legg inn bilde, minst ett godkjent svar og eventuelt et hint og en forklaring for hver luke. Erstatt den automatiske `days`-listen med en liste som inneholder alle 24 lukene i rekkefølge. Eksempel:
+Legg bildefilene i en mappe kalt `bilder` i denne mappen. Åpne `quiz-data.js` og legg inn bilde, minst ett godkjent svar og eventuelt et hint, en forklaring og en lenke for hver luke. Erstatt den automatiske `days`-listen med en liste som inneholder alle 24 lukene i rekkefølge. Eksempel:
 
 ```js
 const QUIZ_CONFIG = {
@@ -26,11 +26,12 @@ QUIZ_CONFIG.days[0] = {
   image: "bilder/luke01.jpg",
   answers: ["pilfink", "pilfinken"],
   hint: "En liten fugl.",
-  explanation: "Her kan du skrive en forklaring."
+  explanation: "Her kan du skrive en forklaring.",
+  link: "https://example.org/arter/pilfink"
 };
 ```
 
-Bruk indeks `1` for luke 2 og så videre. Endringer inne i `Array.from` brukes på alle lukene; legg derfor hver oppgave inn separat slik som i eksempelet. Bildestien må stemme nøyaktig med filnavnet, inkludert filtypen (for eksempel `.png` eller `.jpg`). Hint er valgfritt: utelat `hint` eller la teksten være tom hvis oppgaven ikke skal ha hint. Når både svar og et bilde som kan lastes er på plass, er luken klar. Mangler ett av dem, vises «Quiz ikke klar» først når datoen er nådd. Endre `maxAttempts` for å velge en annen forsøksgrense; den må være et positivt heltall.
+Bruk indeks `1` for luke 2 og så videre. Endringer inne i `Array.from` brukes på alle lukene; legg derfor hver oppgave inn separat slik som i eksempelet. Bildestien må stemme nøyaktig med filnavnet, inkludert filtypen (for eksempel `.png` eller `.jpg`). Hint og lenke er valgfrie: utelat feltet eller la teksten være tom hvis det ikke skal brukes. Erstatt eksempeladressen med en fullstendig `https://`- eller `http://`-adresse til informasjon om arten. Lenken vises bare etter riktig svar og åpnes i en ny fane. Når både svar og et bilde som kan lastes er på plass, er luken klar. Mangler ett av dem, vises «Quiz ikke klar» først når datoen er nådd. Endre `maxAttempts` for å velge en annen forsøksgrense; den må være et positivt heltall.
 
 ## Slik fungerer kalenderen
 

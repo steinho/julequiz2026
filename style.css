@@ -19,7 +19,7 @@ body {
 
 button, input { font: inherit; }
 button { cursor: pointer; }
-button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #f5cd7a; outline-offset: 3px; }
+button:focus-visible, input:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid #f5cd7a; outline-offset: 3px; }
 .page { width: min(1080px, calc(100% - 40px)); margin: auto; }
 .hero { text-align: center; padding: 66px 0 50px; }
 .ornament { color: #e7c779; font-size: 19px; margin-bottom: 24px; }
@@ -76,6 +76,7 @@ dialog h2 { font-size: 2.2rem; margin: 0 35px 20px 0; color: #153b2d; }
 .result { padding: 13px 15px; background: #e8efe2; border-left: 4px solid #477451; margin: 18px 0; line-height: 1.5; }
 .result strong { display: block; }
 .result p { margin: 6px 0 0; white-space: pre-wrap; }
+.species-link { display: inline-block; margin-top: 10px; color: #15552e; font-weight: 700; }
 .reset-note { color: #526457; font-size: .9rem; }
 .reset-quiz { padding: 11px 18px; border: 0; border-radius: 5px; background: #8c3230; color: white; font-weight: 700; }
 .reset-quiz:hover { background: #6f2322; }
