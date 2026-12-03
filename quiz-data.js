@@ -58,9 +58,18 @@ QUIZ_CONFIG.days[4] = {
 
 QUIZ_CONFIG.days[5] = {
   day: 6,
-  image: "./bilder/eksempel.jpg",
-  answers: ['eksempel'],
-  hint: "Dette er et eksempel på en quizdag",
-  explanation: "Eksempel - eksempel",
-  link: "https://snl.no/eksempel"
+  image: "./bilder/vortebiter.jpg",
+  answers: ['vortebiter'],
+  hint: "Nei denne er for lett",
+  explanation: "Vorte-biter - vortebiter",
+  link: "https://artsdatabanken.no/arter/takson/71824/beskrivelse"
+};
+
+QUIZ_CONFIG.days[6] = {
+  day: 7,
+  image: "./bilder/grizzlybjorn.jpg",
+  answers: ['grizzlybjørn'],
+  hint: "En velldig stemt S-lyd i navnet - til gris å være",
+  explanation: "Gris-ly-bjørn - grizzlybjørn",
+  link: "https://snl.no/grizzlybj%C3%B8rn"
 };
