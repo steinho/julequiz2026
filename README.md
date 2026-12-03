@@ -34,7 +34,7 @@ Bruk indeks `1` for luke 2 og så videre. Endringer inne i `Array.from` brukes p
 
 ## Slik fungerer kalenderen
 
-Lukene åpnes ved midnatt på datoen i `Europe/Oslo` og er tilgjengelige også etter jul. Dersom det finnes et hint, kan brukeren velge «Vis hint». Svar ignorerer store og små bokstaver og innledende og avsluttende mellomrom. Alle gjett vises. Riktig svar avslutter oppgaven med en grønn hake; etter siste feilaktige forsøk vises fasit og forklaring, og luken markeres med et rødt kryss. Da kan brukeren velge «Prøv på nytt» for å nullstille denne luken og slette dens tidligere gjett. Andre luker påvirkes ikke.
+Lukene åpnes ved midnatt på datoen i `Europe/Oslo` og er tilgjengelige også etter jul. Dersom det finnes et hint, kan brukeren velge «Vis hint». Svar ignorerer store og små bokstaver og innledende og avsluttende mellomrom. Alle gjett vises. Riktig svar avslutter oppgaven med en grønn hake og viser fasit og forklaring. Etter siste feilaktige forsøk markeres luken med et rødt kryss, uten at fasit eller forklaring vises. Da kan brukeren velge «Prøv på nytt» for å nullstille denne luken og slette dens tidligere gjett. Andre luker påvirkes ikke.
 
 Gjett og status lagres i nettleserens `localStorage` på den enkelte enheten. De deles ikke mellom nettlesere eller enheter og kan forsvinne når nettleserdata slettes. Dersom lagring feiler, vises en advarsel. Lagring for lokalt åpnede filer (`file://`) kan variere mellom nettlesere; bruk gjerne en lokal webserver dersom nettleseren ikke tillater dette.
 

@@ -156,8 +156,10 @@ function renderQuiz(quiz, image) {
   if (finished) {
     const result = makeElement("div", "result");
     result.append(makeElement("strong", "", state.status === "correct" ? "Riktig svar! ✨" : "Ingen forsøk igjen."));
-    result.append(makeElement("p", "", `Fasit: ${quiz.answers.join(", ")}`));
-    if (quiz.explanation.trim()) result.append(makeElement("p", "", quiz.explanation));
+    if (state.status === "correct") {
+      result.append(makeElement("p", "", `Fasit: ${quiz.answers.join(", ")}`));
+      if (quiz.explanation.trim()) result.append(makeElement("p", "", quiz.explanation));
+    }
     content.append(result);
     if (state.status !== "correct") {
       const reset = makeElement("button", "reset-quiz", "Prøv på nytt");
