@@ -73,3 +73,30 @@ QUIZ_CONFIG.days[6] = {
   explanation: "Gris-ly-bjørn - grizzlybjørn",
   link: "https://snl.no/grizzlybj%C3%B8rn"
 };
+
+QUIZ_CONFIG.days[7] = {
+  day: 8,
+  image: "./bilder/flekkmarihand.jpg",
+  answers: ['flekkmarihånd'],
+  hint: "Ikke ukjent skuespiller det her.... minner om google muligheter her https://nortaxa.artsdatabanken.no/",
+  explanation: "Flekk-mari-hånd - flekkmarihånd",
+  link: "https://artsdatabanken.no/arter/takson/132188/beskrivelse"
+};
+
+QUIZ_CONFIG.days[8] = {
+  day: 9,
+  image: "./bilder/nattergal.jpg",
+  answers: ['nattergal'],
+  hint: "Nei - for lett",
+  explanation: "Natte-r-gal - nattergal",
+  link: "https://snl.no/nattergal"
+};
+
+QUIZ_CONFIG.days[9] = {
+  day: 10,
+  image: "./bilder/rodrev.jpg",
+  answers: ['rødrev'],
+  hint: "Også for lett - spør heller en venn.",
+  explanation: "Rød-rev - rødrev",
+  link: "https://artsdatabanken.no/arter/takson/31176/beskrivelse"
+};
