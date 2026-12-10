@@ -100,3 +100,21 @@ QUIZ_CONFIG.days[9] = {
   explanation: "Rød-rev - rødrev",
   link: "https://artsdatabanken.no/arter/takson/31176/beskrivelse"
 };
+
+QUIZ_CONFIG.days[10] = {
+  day: 11,
+  image: "./bilder/havert.jpg",
+  answers: ['havert'],
+  hint: "Marint dyr",
+  explanation: "Hav-ert - havert",
+  link: "https://snl.no/havert"
+};
+
+QUIZ_CONFIG.days[11] = {
+  day: 12,
+  image: "./bilder/notteskrike.jpg",
+  answers: ['nøtteskrike'],
+  hint: "Fugleriket",
+  explanation: "Nøtte-skrike - nøtteskrike",
+  link: "https://snl.no/nøtteskrike"
+};
