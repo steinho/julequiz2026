@@ -118,3 +118,12 @@ QUIZ_CONFIG.days[11] = {
   explanation: "Nøtte-skrike - nøtteskrike",
   link: "https://snl.no/nøtteskrike"
 };
+
+QUIZ_CONFIG.days[12] = {
+  day: 13,
+  image: "./bilder/kulefisk.jpg",
+  answers: ['kulefisk','kulefisker'],
+  hint: "Eksotisk fisk",
+  explanation: "Kule-fisk - kulefisk, kulefisker",
+  link: "https://snl.no/kulefisker"
+};
