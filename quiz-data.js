@@ -145,3 +145,12 @@ QUIZ_CONFIG.days[14] = {
   explanation: "Fiske-måke - fiskemåke",
   link: "https://snl.no/fiskemåke"
 };
+
+QUIZ_CONFIG.days[15] = {
+  day: 16,
+  image: "./bilder/tarnseiler.jpg",
+  answers: ['tårnseiler'],
+  hint: "Atter en føggel",
+  explanation: "Tårn-seiler - tårnseiler",
+  link: "https://snl.no/tårnseiler"
+};
