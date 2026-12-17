@@ -154,3 +154,21 @@ QUIZ_CONFIG.days[15] = {
   explanation: "Tårn-seiler - tårnseiler",
   link: "https://snl.no/tårnseiler"
 };
+
+QUIZ_CONFIG.days[16] = {
+  day: 17,
+  image: "./bilder/snabeluer.jpg",
+  answers: ['snabeluer'],
+  hint: "Fisk",
+  explanation: "Snabel-uer - snabeluer",
+  link: "https://snl.no/snabeluer"
+};
+
+QUIZ_CONFIG.days[17] = {
+  day: 18,
+  image: "./bilder/brushane.jpg",
+  answers: ['brushane'],
+  hint: "Fugleriket",
+  explanation: "Brus-hane - brushane",
+  link: "https://snl.no/brushane"
+};
