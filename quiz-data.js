@@ -172,3 +172,21 @@ QUIZ_CONFIG.days[17] = {
   explanation: "Brus-hane - brushane",
   link: "https://snl.no/brushane"
 };
+
+QUIZ_CONFIG.days[18] = {
+  day: 19,
+  image: "./bilder/gullbasse.jpg",
+  answers: ['gullbasse'],
+  hint: "Insektriket",
+  explanation: "Gull-basse - gullbasse",
+  link: "https://snl.no/gullbasse"
+};
+
+QUIZ_CONFIG.days[19] = {
+  day: 20,
+  image: "./bilder/tranebaer.jpg",
+  answers: ['tranebær'],
+  hint: "Planteverden",
+  explanation: "Trane-bær - tranebær",
+  link: "https://snl.no/tranebær"
+};
